@@ -5,7 +5,7 @@
   <!-- Orange Pi -->
 
   <!-- Orange Pi 5 Pro -->
-  <project path="device/opi/opi5_pro" name="dvab-sarma/android_device_opi_opi5_pro" remote="github" revision="android-17.0" >
+  <project path="device/opi/opi5_pro" name="djlucas/android_device_opi_opi5_pro" remote="github" revision="android-17.0" >
     <linkfile src="mkimg_gpt.sh" dest="opi5_pro-mkimg.sh" />
   </project>
 
@@ -15,7 +15,7 @@
 
   <!-- </project> -->
   <!-- Orange Pi 5 pro kernel-->
-  <project path="device/opi/opi5_pro-kernel" name="dvab-sarma/android_device_opi_opi5_pro-kernel" remote="github" revision="android-17.0" />
+  <project path="device/opi/opi5_pro-kernel" name="djlucas/android_device_opi_opi5_pro-kernel" remote="github" revision="android-17.0" />
     <!-- Orange Pi 3b Kernel-->
   <!-- <project path="device/opi/opi3b-kernel" name="dvab-sarma/android_device_opi_opi3b-kernel" remote="github" revision="android-16.0" /> -->
 
